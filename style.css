@@ -1,0 +1,56 @@
+
+body{
+    background-color: rgb(29, 179, 190);
+}
+
+@font-face {
+    font-family: 'bauhaus_93regular';
+    src: url('fonts/bauhaus_93_regular.woff2') format('woff2'),
+         url('fonts/bauhaus_93_regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+div{
+    width: 600px;
+    min-height: 777px;
+background-color: beige;
+border: 1px solid black;
+margin: 20px;
+padding: 60px;
+font-family: 'Courier New', Courier, monospace;
+text-align: justify;
+}
+
+
+#mysecondparagraph {
+    font-family: "lores-12", sans-serif;
+font-weight: 700;
+font-style: normal;
+    text-align: right;
+    width: 50ch;
+    margin-left: auto;
+}
+
+#mylargeX {
+    font-family: "lores-12", sans-serif;
+font-weight: bold;
+font-size: 65px;
+
+}
+
+#mylargeA {
+   font-family: 'bauhaus_93regular', sans-serif;
+font-weight: bold;
+font-size: 65px;
+}
+
+#myfirstparagraph, #mythirdparagraph {
+    line-height: 36px;
+
+}
+
+#myfirstparagraph{
+    margin-top: 120px;
+}
